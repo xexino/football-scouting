@@ -43,10 +43,10 @@
 |---|---|---|---|---|---|
 | MQTT (QoS, retained, LWT, TLS, ACLs, Sparkplug B awareness) | E2 | E3 | Medium | P1 | F01 |
 | OPC UA (information model, subscriptions, security modes) | E0 | E3 | Large | P1 | F01 (simulator + adapter, ideally C#) |
-| Industrial telemetry modelling (ISA-95 hierarchy, tags, units, quality codes) | E2–E4 (MES, claimed) | E3 visible | Visibility | P1 | F01 |
+| Industrial telemetry modelling (ISA-95 hierarchy, tags, units, quality codes) | E2 code / E4c | E3 visible | Visibility | P1 | F01 |
 | Time-series DB (TimescaleDB hypertables, continuous aggregates, retention) | E0 | E3 | Large | P1 | F01 |
 | Edge computing (store-and-forward, offline buffering) | E0 | E2–E3 | Large | P2 | F01 edge gateway |
-| MES / IT-OT integration patterns | E4 claimed, E2 code | E3 visible | Visibility | P1 | F01 docs + .NET component |
+| IT/OT integration patterns | E4 claimed, E2 code | E3 visible | Visibility | P1 | F01 docs + .NET component |
 | OT security awareness (IEC 62443 zones/conduits) | E0 | E2 | Medium | P3 | F01 threat model |
 
 ### Applied AI
@@ -67,8 +67,7 @@
 
 The first draft of this analysis recommended Azure, based only on code evidence. CV v2 and the owner's decision change that:
 1. AWS (EC2, S3, IAM) is listed as professional experience, so there is existing context to build on.
-2. The industrial IoT ecosystem in the owner's current role is offered on AWS, so AWS evidence is directly relevant.
-3. AWS has the largest share of general Cloud/DevOps/Platform postings, which keeps all target roles open.
+2. AWS has the largest share of general Cloud/DevOps/Platform postings, which keeps all target roles open.
 
 Trade-offs, and how they are handled:
 - **Amazon RDS does not support TimescaleDB.** Flagship 01's ADR-0004 makes the placement explicit (in-cluster for demos; managed Timescale or self-managed for production).

@@ -16,8 +16,8 @@
 
 ## 2. Executive summary
 
-1. **The account currently tells two disconnected stories.** 2021–2024: bootcamp-era MERN/React exercises, C#/.NET and Java/Spring learning projects, one tiny AWS SDK call, one MQTT-over-TLS client. Nov 2026: three large, well-engineered Python systems (football scouting SaaS, football prediction lab, AI video pipeline) built in days. Nothing yet tells the *Industrial Cloud & AI* story, apart from two small C# utilities for Siemens Opcenter EX (MES) model files and one MQTT client.
-2. **The real differentiator is hidden.** Hands-on industrial-software work (MES tooling, telemetry integration, DevOps on an industrial platform) is rare and well paid in European manufacturing. GitHub shows it in exactly one 2024 console app, which needs clean-up before it can be shown (§6).
+1. **The account currently tells two disconnected stories.** 2021–2024: bootcamp-era MERN/React exercises, C#/.NET and Java/Spring learning projects, one tiny AWS SDK call, one MQTT-over-TLS client. Nov 2026: three large, well-engineered Python systems (football scouting SaaS, football prediction lab, AI video pipeline) built in days. Nothing yet tells the *Industrial Cloud & AI* story, apart from two small C# utilities for industrial model files and one MQTT client.
+2. **The real differentiator is hidden.** Hands-on industrial-software work (industrial integration, telemetry, DevOps) is rare and well paid in European manufacturing. GitHub shows it in exactly one 2024 console app, which needs clean-up before it can be shown (§6).
 3. **The 2026 repositories are the strongest engineering evidence on the account**, with multi-tenancy, RBAC, Alembic migrations, CI with PostgreSQL, a security audit, backup/restore, walk-forward model validation, runbooks and a watchdog. But **they were authored almost entirely through Claude** (commit author "Claude", or a Claude co-author trailer). That is legitimate and increasingly normal, but it changes what the code proves. It proves you can **direct, specify, review and ship** systems with AI. On its own it does not prove you can write or debug them by hand, and senior interviews probe exactly that. The roadmap addresses this (§8).
 4. **Domain fit is weak for the target roles.** Football scouting and betting simulation (prediction lab) and YouTube content generation (AI-Project) read as hobby domains. Betting can be an outright negative signal for some employers. Their *engineering* transfers; their *domain* should be de-emphasised.
 5. **Some older public repos need security and confidentiality clean-up before any profile promotion** (§6).
@@ -65,9 +65,9 @@ Detailed scores are in GITHUB_REPOSITORY_SCORECARD.md. Here are the narrative fi
 - **Relevance:** medium for Applied AI (orchestration, provider abstraction, evaluation/QC mindset); low domain fit.
 
 ### 4.4 Industrial evidence — `DirectoryFileGuidChanger`, `FileChangerGuid` (C#, Feb 2024)
-- **Purpose:** console tool that regenerates GUIDs and references in **Siemens Opcenter EX** model files (`Type.ul` / `Command.ul`) when cloning functional blocks, replacing a manual task.
+- **Purpose:** console tool that regenerates GUIDs and references in industrial application model files when cloning functional blocks, replacing a manual task.
 - **Quality:** single `Program.cs`, no tests or README; `.vs/`, `bin/` and `obj/` committed; the commit message admits a known bug ("run the program 2 times").
-- **Value:** this is the **only code evidence of MES/industrial work**, and it is real, hand-written and solves an actual workflow problem.
+- **Value:** this is the **only code evidence of industrial work**, and it is real, hand-written and solves an actual workflow problem.
 - **Problem:** it needs confidentiality clean-up before it can be shown (§6).
 
 ### 4.5 `salma` — MQTT over TLS client + Tkinter GUI (Python, Sep 2024, with a collaborator)
@@ -133,7 +133,7 @@ General lessons applied to all new work:
 
 ## 7. Strengths to build on
 
-1. **Industrial domain experience** (MES tooling; integration and DevOps on an industrial platform since 2024, per CV v2): rare and valuable. *Must be verified against your CV and kept generic.*
+1. **Industrial domain experience** (industrial integration and DevOps, per CV v2): rare and valuable. *Must be verified against your CV and kept generic.*
 2. **Polyglot base:** C#/.NET, Java/Spring, Python, JavaScript/TypeScript/React, SQL (SQL Server, PostgreSQL, SQLite, MongoDB).
 3. **Strong delivery discipline in 2026 work:** tests, migrations, CI, security audits, runbooks, honest status reporting ("does not beat the market"), data-licensing governance. This mindset is exactly what senior roles look for.
 4. **MQTT/TLS basics** already touched, a natural bridge to industrial telemetry.

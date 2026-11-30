@@ -54,7 +54,7 @@
 |---|---|
 | **Showcase** | football-scouting, football-prediction-agent |
 | **Improve** | AI-Project, xexino (profile) |
-| **Reuse** | DirectoryFileGuidChanger + FileChangerGuid (→ generic Opcenter-style model tooling idea, synthetic data), salma (→ MQTT/TLS ingestion), football-scouting patterns (auth/RBAC/tenancy/audit/migrations/backup/MCP), prediction-agent ops patterns (watchdog, runbooks, immutable audit) |
+| **Reuse** | DirectoryFileGuidChanger + FileChangerGuid (→ generic model-file tooling idea, synthetic data), salma (→ MQTT/TLS ingestion), football-scouting patterns (auth/RBAC/tenancy/audit/migrations/backup/MCP), prediction-agent ops patterns (watchdog, runbooks, immutable audit) |
 | **Archive recommendation** | aahproshop, CustomerOverview, the .NET/Java exercise repos, both old portfolios (after the new site), all bootcamp-era front-end repos |
 | **Deprioritize** | projectHased-sfe-, RegistraionAndLogin…, football-scout, 10 empty repos, 7 forks |
 

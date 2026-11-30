@@ -20,7 +20,7 @@
 |---|---|---|---|
 | Python | E3 | AI | football-scouting (FastAPI SaaS), football-prediction-agent (statistical models, pipelines), AI-Project (media pipeline) |
 | Python | E2 | H | salma (paho-mqtt + Tkinter), projectHased-sfe- (Django REST) |
-| C# / .NET | E2 | H | DirectoryFileGuidChanger, FileChangerGuid (Opcenter EX model tooling); WPF/MVVM, ADO.NET, LINQ, design patterns (E1) |
+| C# / .NET | E2 | H | DirectoryFileGuidChanger, FileChangerGuid (industrial model-file tooling); WPF/MVVM, ADO.NET, LINQ, design patterns (E1) |
 | Java / Spring Boot | E1–E2 | H | Spring Security registration with email tokens, JPA/PostgreSQL; AWS SDK v2 S3 listing |
 | JavaScript / React | E2 | H | MERN apps, Redux, Next.js 12 portfolio, Tailwind dashboards (2021–2023) |
 | TypeScript / React + Vite | E3 | AI | football-prediction-agent dashboard (8 pages, TS tests) |
@@ -67,7 +67,7 @@
 
 | Skill | Level | Auth. | Evidence |
 |---|---|---|---|
-| Siemens Opcenter EX (MES) model files | E2 code / **E4 claimed** | H | GUID/reference tooling for Opcenter model files; professional use to be confirmed by CV |
+| Industrial application model files | E2 | H | GUID/reference tooling for model files |
 | MQTT (incl. TLS) | E2 | H | paho-mqtt client and GUI over TLS 8883 |
 | OPC UA | **E0** | — | — |
 | Time-series databases | **E0** | — | — |
@@ -103,7 +103,7 @@
 | AWS (EC2, S3, IAM) | Listed | E1 | Depth + visibility: F02 |
 | RAG, MCP, LLM-assisted testing | Documentation RAG, MCP agentic UI generation, bug-history risk warnings | MCP server E3 (AI); RAG E0 | Visibility: F03 |
 | Python | Data-pipeline components | E3 (AI) / E2 (H) | Ownership |
-| Node.js / Express / React / TypeScript | Freelance + current role | E2 (H) / E3 (AI) | OK |
+| Node.js / Express / React / TypeScript | Freelance + professional | E2 (H) / E3 (AI) | OK |
 | Integration bridge & telemetry pipeline | "High-throughput … zero-loss synchronization" | E0 public | **Needs a measurable, non-confidential description**, and F01 as public proof |
 | Test automation | 8 h manual → sub-minute (self-reported) | — | Keep as a CV claim; be ready to explain it in interviews |
 | Mendix, OData | Listed | E0 | Not needed for target roles |
@@ -114,6 +114,6 @@ Implication: for DevOps/Kubernetes the gap is mostly **public evidence**, not le
 ## Inputs needed to complete verification
 
 1. ✅ CV v2 received. Open question: electrical-engineering background (no EE qualification on the CV).
-2. Which professional technologies you may name publicly (e.g. "Siemens Opcenter EX", SQL Server, .NET versions) and what must stay confidential.
+2. ✅ Rule: no employer, client or employer-product names in public material.
 3. Certifications, if any.
 4. Access decision for the 8 private repositories.

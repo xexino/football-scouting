@@ -53,7 +53,7 @@ Estimates are **focused working hours with AI pair-programming and you in the lo
 
 Other items:
 - **Decision:** whether to replace the prediction-agent "dispatcher" (a GitHub runner held continuously) with on-demand scheduling now, or in M4.
-- **Needs:** CV; employer/naming rules; degree confirmation; the live portfolio's source location.
+- **Needs:** degree confirmation; the live portfolio's source location.
 - **Repo access:** I can only write to `football-scouting` in this session. Writing to `xexino/xexino` and the other repos needs them added to the session with push access, and pushing to them is a public change, so it needs your approval.
 
 ### M3: Flagship 01, industrial-ai-operations-platform (70–100 h)
@@ -141,7 +141,7 @@ These are estimates. I will track actual hours per milestone and correct the pla
 1. ✅ **AWS** chosen (2026-11-30).
 2. ✅ Decided: these documents are committed to `football-scouting` (branch `claude/portfolio-audit-roadmap-a1h93d`), with security specifics removed.
 3. 🔄 Email credentials rotated (owner, 2026-11-30); remaining clean-up items still to confirm.
-4. ✅ CV v2 received. Still open: naming rules for employer/clients, and the electrical-engineering question.
+4. ✅ CV v2 received. Rule: no employer/client names in public material. Still open: the electrical-engineering question.
 5. ✅ Private repos audited (9). Still open: live portfolio source location.
 6. Weekly hours available, which sets the calendar.
 7. ✅ Approved. Note: this session can only create **private** repos, so flip visibility to public yourself after review.
