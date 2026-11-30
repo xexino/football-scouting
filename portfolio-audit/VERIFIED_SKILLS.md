@@ -10,7 +10,7 @@
 | **E1** | Exercise, course or tutorial follow-along |
 | **E2** | Small own project / working utility |
 | **E3** | Substantial project with tests, CI or deployment |
-| **E4** | Professional, production use (needs CV or a reference; none verified yet) |
+| **E4c** | Claimed on CV v2 for professional use; plausible and consistent, but not independently verifiable from code |
 
 **Authorship flag:** `H` = hand-written by you (pre-2025 commits, your author name, no AI trailer); `AI` = delivered mainly through an AI coding agent (author "Claude" or Claude co-author). An `AI` item proves you specified, reviewed and shipped it. It still has to be personally defended in interviews.
 
@@ -72,7 +72,7 @@
 | OPC UA | **E0** | — | — |
 | Time-series databases | **E0** | — | — |
 | Edge computing | **E0** | — | — |
-| Electrical engineering | **unverified** | — | Stated in your brief; old portfolio says *bachelor in computer science*. Confirm with CV |
+| Electrical engineering | **unverified** | — | Stated in your brief; CV v2 lists a BSc in Web Application & Mobile Technologies Development only |
 
 ## Applied AI and data
 
@@ -94,9 +94,26 @@
 - Security audits with tracked remediation.
 - Weaknesses: committed build output, IDE files and secrets in older repos; minimal READMEs before 2026; commit messages like "update" / "new try".
 
+## CV v2 claims vs code evidence (update 2026-11-30)
+
+| Area | CV v2 claim (professional) | Public code evidence | Gap type |
+|---|---|---|---|
+| Kubernetes / Rancher / Helm / Argo CD / Harbor | Supported multi-tenant clusters; Helm packaging; zero-downtime deploys | E0 | **Visibility**: F02 shows it publicly |
+| GitLab CI/CD, SonarQube quality gates | Modular pipelines; frontend gate compliance 78% → 93% (self-reported) | GitHub Actions E3 (AI) | Visibility |
+| AWS (EC2, S3, IAM) | Listed | E1 | Depth + visibility: F02 |
+| RAG, MCP, LLM-assisted testing | Documentation RAG, MCP agentic UI generation, bug-history risk warnings | MCP server E3 (AI); RAG E0 | Visibility: F03 |
+| Python | Data-pipeline components | E3 (AI) / E2 (H) | Ownership |
+| Node.js / Express / React / TypeScript | Freelance + current role | E2 (H) / E3 (AI) | OK |
+| Integration bridge & telemetry pipeline | "High-throughput … zero-loss synchronization" | E0 public | **Needs a measurable, non-confidential description**, and F01 as public proof |
+| Test automation | 8 h manual → sub-minute (self-reported) | — | Keep as a CV claim; be ready to explain it in interviews |
+| Mendix, OData | Listed | E0 | Not needed for target roles |
+| Education | BSc Web Application & Mobile Technologies Development, ESTC, 2022 | — | Conflicts with the "Electrical Engineering background" in the brief |
+
+Implication: for DevOps/Kubernetes the gap is mostly **public evidence**, not learning from zero. Real learning gaps remain Terraform, AWS networking/IAM depth, observability, OPC UA, TimescaleDB, LLM evaluation and AI security.
+
 ## Inputs needed to complete verification
 
-1. CV (degrees, employers, roles, dates, technologies used professionally).
+1. ✅ CV v2 received. Open question: electrical-engineering background (no EE qualification on the CV).
 2. Which professional technologies you may name publicly (e.g. "Siemens Opcenter EX", SQL Server, .NET versions) and what must stay confidential.
 3. Certifications, if any.
 4. Access decision for the 8 private repositories.

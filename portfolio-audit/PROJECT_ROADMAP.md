@@ -8,7 +8,7 @@
 |---|---|---|
 | M1 Audit & skill mapping | ✅ (this delivery) | Your review |
 | M2 Positioning, security clean-up, GitHub profile | ⏸ | Approval + inputs (CV, decisions below) |
-| M3 Flagship 01: industrial-ai-operations-platform | ⬜ | M2 |
+| M3 Flagship 01: industrial-ai-operations-platform | 🔄 step 3.1 done (design); repo created **private** | Your review of the design → make public; approve 3.2 |
 | M4 Flagship 02: cloud-native-platform-infrastructure | ⬜ | M3 MVP (needs a workload to deploy) |
 | M5 Flagship 03: production-ai-knowledge-platform | ⬜ | M2 (can overlap M4) |
 | M6 Integration, reliability & testing | ⬜ | M3 + M4 + M5 |
@@ -20,7 +20,7 @@
 
 ```
             ┌──────────────── cloud-native-platform-infrastructure (F02) ────────────────┐
-            │  Terraform (Azure: VNet, AKS, ACR, Key Vault, PostgreSQL Flexible, Blob)   │
+            │  Terraform (AWS: VPC, EKS, ECR, IAM/OIDC, KMS, Secrets Manager, S3, Budgets)│
             │  local: kind/k3d · Helm charts · Argo CD (GitOps) · Prometheus · Grafana   │
             │  Loki · OpenTelemetry collector · Trivy/Checkov scans · backups · Infracost│
             └──────────────┬──────────────────────────────────────────┬──────────────────┘
@@ -80,11 +80,11 @@ Other items:
 | 4.4 | HPA autoscaling (+ KEDA on MQTT/queue lag as a stretch goal), PodDisruptionBudgets, resource limits, NetworkPolicies | 6–8 h |
 | 4.5 | Security: Trivy image scan, Checkov/tfsec IaC scan, gitleaks, SBOM, signed images (cosign) in GitHub Actions | 6–8 h |
 | 4.6 | Backup/DR: Velero or DB-native backups, documented restore drill with measured RTO/RPO | 6–8 h |
-| 4.7 | **Terraform for Azure** (written and `plan`-validated in CI *without* applying): VNet/subnets/NSG, AKS with workload identity, ACR, Key Vault, PostgreSQL Flexible, budgets/alerts, remote state; GitHub OIDC (no static secrets) | 14–20 h |
-| 4.8 | Cost estimation (Infracost on the Terraform) + teardown runbook | 3–4 h |
-| 4.9 | ⏸ **Optional, approval required:** short-lived real `apply` to Azure for a demo and screenshots, then verified `destroy` | 4–6 h + cloud cost |
+| 4.7 | **Terraform for AWS** (written and `plan`-validated in CI *without* applying): VPC/subnets/security groups, EKS with Pod Identity, ECR, KMS, Secrets Manager, S3 (remote state + backups), Budgets/alerts; GitHub OIDC (no static secrets); TimescaleDB placement per F01 ADR-0004 | 14–20 h |
+| 4.8 | Cost estimation (Infracost + AWS Pricing Calculator) + teardown runbook | 3–4 h |
+| 4.9 | ⏸ **Optional, approval required:** short-lived real `apply` to AWS for a demo and screenshots, then verified `destroy` | 4–6 h + cloud cost |
 
-**No cloud resource is created without your explicit approval of a cost estimate.** Real figures come from Infracost and the Azure Pricing Calculator in step 4.8.
+**No cloud resource is created without your explicit approval of a cost estimate.** Real figures come from Infracost and the AWS Pricing Calculator in step 4.8.
 
 ### M5: Flagship 03, production-ai-knowledge-platform (70–100 h)
 | Step | Content | Est. |
@@ -138,16 +138,17 @@ These are estimates. I will track actual hours per milestone and correct the pla
 
 ## 5. Decisions needed from you before M2
 
-1. Approve the **Azure** recommendation, or choose AWS.
+1. ✅ **AWS** chosen (2026-11-30).
 2. ✅ Decided: these documents are committed to `football-scouting` (branch `claude/portfolio-audit-roadmap-a1h93d`), with security specifics removed.
-3. Security clean-up of older repos (shared privately; you execute).
-4. Provide CV and naming rules (employer, Siemens Opcenter, clients).
-5. Location of the live portfolio source; whether to audit the 8 private repos.
+3. 🔄 Email credentials rotated (owner, 2026-11-30); remaining clean-up items still to confirm.
+4. ✅ CV v2 received. Still open: naming rules for employer/clients, and the electrical-engineering question.
+5. ✅ Private repos audited (9). Still open: live portfolio source location.
 6. Weekly hours available, which sets the calendar.
-7. Whether new flagship repos may be created (public) under your account when M3 starts.
+7. ✅ Approved. Note: this session can only create **private** repos, so flip visibility to public yourself after review.
 
 ## 6. Change log
 
 | Date | Change |
 |---|---|
 | 2026-11-30 | M1 completed: audit, scorecard, skills, gaps, positioning, roadmap |
+| 2026-11-30 | CV v2 integrated; AWS chosen; 9 private repos audited; `industrial-ai-operations-platform` created (private) with architecture, 9 ADRs and specs (step 3.1) |

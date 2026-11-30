@@ -46,7 +46,7 @@
 | hms-bridge, salma_project, sharitFront, react-1, react-router, layout-num1, css-layout, checkpoint-react, test (empty) | — | — | — | — | — | — | — | — | — | Deprioritize (empty) |
 | xexino (profile repo, empty) | — | — | — | — | — | — | — | — | — | **Improve** → profile README (M2) |
 | 7 forks | — | — | — | — | — | — | — | — | — | Deprioritize (hide or archive) |
-| 8 private repos | ? | ? | ? | ? | ? | ? | ? | ? | ? | **Not audited** (access needed) |
+| 9 private repos | — | — | — | — | — | — | — | — | ≤ 10 | Audited: keep private; `cassanova-dashboard` and `investments` are empty (see audit §4.12) |
 
 ## Classification summary
 
@@ -71,7 +71,7 @@ Nothing has been archived, deleted, made private or modified. All of the above a
 Pin only these three. Six pins padded with weak repos look worse than three strong ones.
 
 **Target end state** (after Milestones 3–6):
-1. industrial-ai-operations-platform
+1. industrial-ai-operations-platform (created 2026-11-30; design phase)
 2. cloud-native-platform-infrastructure
 3. production-ai-knowledge-platform
 4. football-scouting (multi-tenant SaaS evidence)

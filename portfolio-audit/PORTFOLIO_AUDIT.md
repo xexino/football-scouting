@@ -9,15 +9,15 @@
 | GitHub account `xexino` | 69 repositories (61 own, 7 forks, 1 profile repo) | Listed via the session's GitHub access; every non-fork repo shallow-cloned (last 30 commits) |
 | Public, non-empty own repos | 43 inspected | File inventory, languages, LOC, tests, CI, Docker, README, commit authorship, secret scan |
 | Empty repos | 10 | Confirmed no commits on any branch |
-| Private repos | **8 not audited** | Need explicit access: `CassanovaDashboard`, `cassanova-dashboard`, `investments`, `prediction-forest-model` (C++), `react-test`, `templateDailyNooker`, `e-commerce` (TypeScript), `WEELITE-SEVINY1`, `hiba` |
+| Private repos | 9 audited (update 2026-11-30) | See §4.12 |
 | Live portfolio `aymanelhamoussi.vercel.app` | **Not reached** | This session's network blocks `*.vercel.app`. Its source code is not in any repository I can see (see §5) |
-| CV / LinkedIn | **Not available** | LinkedIn needs login; no CV provided. Experience claims are therefore *unverified* |
+| CV / LinkedIn | CV v2 received (update 2026-11-30); LinkedIn not reachable | CV claims are recorded as *claimed* (E4c) in VERIFIED_SKILLS.md; code evidence is kept separate |
 | Tests executed | 3 repos | `football-scouting`, `AI-Project`, `football-prediction-agent` (results in §3) |
 
 ## 2. Executive summary
 
 1. **The account currently tells two disconnected stories.** 2021–2024: bootcamp-era MERN/React exercises, C#/.NET and Java/Spring learning projects, one tiny AWS SDK call, one MQTT-over-TLS client. Nov 2026: three large, well-engineered Python systems (football scouting SaaS, football prediction lab, AI video pipeline) built in days. Nothing yet tells the *Industrial Cloud & AI* story, apart from two small C# utilities for Siemens Opcenter EX (MES) model files and one MQTT client.
-2. **The real differentiator is hidden.** Hands-on MES (Opcenter EX) work plus an electrical-engineering background is rare and well paid in European manufacturing. GitHub shows it in exactly one 2024 console app, which needs clean-up before it can be shown (§6).
+2. **The real differentiator is hidden.** Hands-on industrial-software work (MES tooling, telemetry integration, DevOps on an industrial platform) is rare and well paid in European manufacturing. GitHub shows it in exactly one 2024 console app, which needs clean-up before it can be shown (§6).
 3. **The 2026 repositories are the strongest engineering evidence on the account**, with multi-tenancy, RBAC, Alembic migrations, CI with PostgreSQL, a security audit, backup/restore, walk-forward model validation, runbooks and a watchdog. But **they were authored almost entirely through Claude** (commit author "Claude", or a Claude co-author trailer). That is legitimate and increasingly normal, but it changes what the code proves. It proves you can **direct, specify, review and ship** systems with AI. On its own it does not prove you can write or debug them by hand, and senior interviews probe exactly that. The roadmap addresses this (§8).
 4. **Domain fit is weak for the target roles.** Football scouting and betting simulation (prediction lab) and YouTube content generation (AI-Project) read as hobby domains. Betting can be an outright negative signal for some employers. Their *engineering* transfers; their *domain* should be de-emphasised.
 5. **Some older public repos need security and confidentiality clean-up before any profile promotion** (§6).
@@ -96,6 +96,19 @@ Detailed scores are in GITHUB_REPOSITORY_SCORECARD.md. Here are the narrative fi
 `MovieApp`, `TodoList`, `TodoListRedux`, `todo-backend`, `todo-front-end`, `shareitBack`, `Challenge-Back`, `client-ChallengeApp`, `mongo-db-challennge`, `dashboard`, `dashboardcss`, `tailwinddashboard`, `frontend-mentor-challenge-3-hours`, `frontendchallenge1`, `chalenge2`, `react-lvl1`, `reactcours3`, `FirstProjectReactjs`, `Dom-js`, `Es-6-cours`, `css-layout-gomycode`, `portrait`, `WEELITE-SEVINY`, `coursera_project_1`, `MyOldPortfolio`, `aymanElhamoussi`.
 These are learning exercises, mostly with CRA default READMEs, and several committed `node_modules`-sized trees or unknown commit authors. Together they show growth but dilute the profile. **Archive recommendation** for most (archiving keeps them readable; it deletes nothing).
 
+### 4.12 Private repositories (audited after access was granted)
+| Repo | Content | Assessment |
+|---|---|---|
+| `CassanovaDashboard` | React 18 + Vite + Tailwind + Firebase/Firestore business dashboard (KPIs, transactions, leaderboard), Apr 2026, 3 commits | Small real-world app. Firebase web config is committed: that is normal for Firebase, but security then depends entirely on Firestore rules, which are not in the repo. Verify them. Keep private |
+| `prediction-forest-model` | 147 lines of Python (Premier League prediction) next to a vendored SFML C++ SDK (~1,000 files of binaries/docs), Feb 2025 | Early prototype of the football-prediction idea; superseded. Keep private |
+| `e-commerce` | Vercel Next.js Commerce starter, single commit (2023) | Template copy. Keep private |
+| `templateDailyNooker` | Tailwind landing template with `node_modules` committed (2023) | Keep private |
+| `react-test` | Create React App test (2024) | Keep private |
+| `WEELITE-SEVINY1`, `hiba` | Small static HTML pages (2022) | Keep private |
+| `cassanova-dashboard`, `investments` | Empty | Candidates for deletion (your call) |
+
+No secrets were found in the private repos (only `.env.template` files in the Commerce starter). None of them changes the showcase list.
+
 ### 4.11 Empty or placeholder
 Empty: `hms-bridge`, `xexino` (profile repo!), `salma_project`, `sharitFront`, `react-1`, `react-router`, `layout-num1`, `css-layout`, `checkpoint-react`, `test`. README-only: `football-scout`.
 **Deprioritise** them; consider deleting later (your decision, not mine). `xexino/xexino` becomes the profile README in Milestone 2.
@@ -104,7 +117,7 @@ Empty: `hms-bridge`, `xexino` (profile repo!), `salma_project`, `sharitFront`, `
 
 - **Live site** (`aymanelhamoussi.vercel.app`): not reachable from this session (network policy), and **its source is not in any accessible repository**. It may be in a private repo, another account, or deployed from a local folder. **Needed from you:** the source location.
 - **Visible source** `aymanElhamoussi` (homepage `my-new-portfolio-murex.vercel.app`, last commit May 2022): Next.js 12 + styled-components, `next export`. It follows a widely used public portfolio template (component names such as `Acomplishments` and `BackgrooundAnimation`). It lists 4 projects (MovieApp, e-commerce dashboard, ShareIt, the portfolio itself), with placeholder "not available" stamp images as live links and a link to a non-existent `MyNewPortfolio` repo.
-- **Claim to verify:** its timeline says *"2021 – bachelor in computer science"*, while your brief says **Electrical Engineering background**. Your CV must settle which degree(s) you hold. Every public surface has to say the same thing.
+- **Claim to verify:** its timeline says *"2021 – bachelor in computer science"*, your brief says **Electrical Engineering background**, and CV v2 lists a **BSc in Web Application & Mobile Technologies Development (2022)** and no electrical-engineering qualification. Until an EE qualification or EE work is documented, public materials should not claim an EE background.
 - **Assessment:** obsolete content, broken links, template look, no industrial/cloud/AI positioning, unknown accessibility/SEO. Milestone 7 should be a rebuild rather than a patch (see roadmap). Reuse the domain and Vercel project, not the code.
 
 ## 6. Security and confidentiality findings (public repositories)
@@ -120,7 +133,7 @@ General lessons applied to all new work:
 
 ## 7. Strengths to build on
 
-1. **Industrial domain experience** (Opcenter EX/MES) plus an electrical-engineering background: rare and valuable. *Must be verified against your CV and kept generic.*
+1. **Industrial domain experience** (MES tooling; integration and DevOps on an industrial platform since 2024, per CV v2): rare and valuable. *Must be verified against your CV and kept generic.*
 2. **Polyglot base:** C#/.NET, Java/Spring, Python, JavaScript/TypeScript/React, SQL (SQL Server, PostgreSQL, SQLite, MongoDB).
 3. **Strong delivery discipline in 2026 work:** tests, migrations, CI, security audits, runbooks, honest status reporting ("does not beat the market"), data-licensing governance. This mindset is exactly what senior roles look for.
 4. **MQTT/TLS basics** already touched, a natural bridge to industrial telemetry.

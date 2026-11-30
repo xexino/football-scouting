@@ -4,7 +4,9 @@
 
 ## 1. Positioning statement (draft)
 
-> **Industrial Cloud & AI Software Engineer.** I connect the shop floor to the cloud. My background is electrical engineering *(to verify)* and manufacturing execution systems *(Siemens Opcenter, to confirm what may be named)*. I build cloud-native platforms that ingest industrial telemetry (MQTT, OPC UA), run reliably on Kubernetes, and apply AI that engineers can trust, with evidence, citations and measured quality.
+> **Industrial Cloud & AI Software Engineer.** I build software that connects industrial data to the cloud. Since 2024 I have worked on integration, DevOps and applied AI for a large industrial software platform: Kubernetes/Rancher operations, GitLab CI/CD and Helm, telemetry integration, documentation RAG and MCP-based agentic tooling. I build cloud-native platforms that ingest industrial telemetry (MQTT, OPC UA), run reliably on Kubernetes on AWS, and apply AI that engineers can trust, with evidence, citations and measured quality.
+>
+> *(Electrical-engineering background removed until it is documented; CV v2 lists a BSc in Web Application & Mobile Technologies Development.)*
 
 Why this works:
 - **Rare intersection.** Many cloud engineers lack OT/MES context, and many automation engineers lack cloud-native and AI skills. You have the domain half; the flagships add the visible cloud and AI half.
@@ -47,14 +49,14 @@ Avoid applying as a generic "Full-stack React developer". That is where the old 
 ## 5. Consistency across surfaces
 
 One source of truth (your CV) → GitHub profile → portfolio → LinkedIn. Items to reconcile first:
-1. Degree: Electrical Engineering vs "bachelor in computer science" (old portfolio).
+1. Degree: CV v2 = BSc Web Application & Mobile Technologies Development (2022); old portfolio = "bachelor in computer science" (2021); brief = Electrical Engineering. Align all three.
 2. Employer naming and what can be said about clients/projects.
 3. Years of experience and exact titles.
-4. Location / work authorisation for EU roles (affects targeting; tell me what applies).
+4. Location: Italy (CV v2); Italian at professional level. Work authorisation for other EU countries still to confirm.
 
 ## 6. Narrative arc for LinkedIn and interviews
 
-1. **Origin:** electrical engineering → software in manufacturing (MES).
+1. **Origin:** web/mobile engineering degree → freelance full-stack → integration and DevOps on an industrial software platform.
 2. **Problem seen:** shop-floor data is siloed; cloud and AI projects fail on data quality and trust.
 3. **What I built:** an industrial data platform, the cloud platform to run it, and an AI assistant that cites its evidence and refuses to control equipment.
 4. **Proof:** tests, SLOs, load tests, incident drills, cost reports, all reproducible from the repos.
