@@ -7,9 +7,9 @@ implemented. Evidence: `GLOBAL_PROVIDER_COMPARISON.md`, `COMPETITION_COVERAGE_MA
 
 ## 1. What the evidence allows today
 
-| Need | Legally usable source now | Gap |
+| Need | Candidate source (licence status per `DATA_LICENSING_REGISTER.md`) | Gap |
 |---|---|---|
-| Young-player identity (name, DOB, nationality, position, club) | Wikidata (CC0 — coverage not yet measured, endpoint rate-limited during test); TheSportsDB data (Europe / S. America) | African squads sparse everywhere tested |
+| Young-player identity (name, DOB, nationality, position, club) | TheSportsDB data (VERIFIED-COMMERCIAL-OK, data only; Europe / S. America). Wikidata is **UNVERIFIED** (expected CC0, licence page not yet archived; coverage not yet measured) and must not be imported until the register marks it verified | African squads sparse everywhere tested |
 | Clubs, competitions, fixtures | OpenFootball (public domain), TheSportsDB metadata | Morocco not in OpenFootball |
 | Minutes, appearances, goals, assists | **none verified** | needs API-Football test → written terms, or paid provider, or club-imported data |
 | Youth competitions (U17–U23) | **none verified** | Wyscout youth pack (paid) — founder decision |
